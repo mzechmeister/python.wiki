@@ -8,6 +8,11 @@ from gplot import *
 gplot([1,2,0,4,3.5], 'w l')
 ```
 ### More examples
+Add another curve to the plot
+```python
+gplot+('sin(x)')
+```
+
 Chained settings
 ```python
 gplot.mxtics().mytics(2)
