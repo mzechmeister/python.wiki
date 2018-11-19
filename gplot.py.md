@@ -33,6 +33,7 @@ gplot.splot('sin(x)/x*sin(y)/y')
 2. [PyGnuplot](https://github.com/benschneider/PyGnuplot) or https://pypi.python.org/pypi/PyGnuplot
 3. https://github.com/jfindlay/gp.py
 4. https://github.com/fzenke/gpwrap
+5. https://github.com/kookma/Pyla
 
 Highlight summary of gplot.py:
 * python2 and python3 and Jupyter
