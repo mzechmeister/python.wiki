@@ -1,6 +1,6 @@
 # gplot.py
 
-[gplot.py](../../blob/master/gplot.py) is a small and powerful standalone script.
+[gplot.py](../blob/master/gplot.py) is a small and powerful standalone script.
 
 ## Quick start
 ```python
