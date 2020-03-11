@@ -36,7 +36,7 @@ gplot.splot('sin(x)/x*sin(y)/y')
 5. https://github.com/kookma/Pyla
 
 Highlight summary of gplot.py:
-* python2 and python3 and Jupyter
+* python2 and python3 and Jupyter (see [demo](https://github.com/mzechmeister/python/blob/master/gplot_demo.ipynb))
 * gnuplot 4.6 and gnuplot 5
 * attribute methods for all set commands
 * chained settings
