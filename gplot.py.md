@@ -2,6 +2,12 @@
 
 [gplot.py](../blob/master/gplot.py) is a small and powerful standalone script.
 
+## Install
+```
+wget https://raw.githubusercontent.com/mzechmeister/python/master/gplot.py
+python -c "import setuptools; setuptools.setup(name='gplot')" develop --user
+```
+
 ## Quick start
 ```python
 from gplot import *
